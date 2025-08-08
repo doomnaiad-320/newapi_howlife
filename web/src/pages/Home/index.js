@@ -241,237 +241,355 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Services Section */}
-          <div className="w-full py-16 md:py-20 lg:py-24 px-4">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-12 md:mb-16">
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-semi-color-text-0 mb-4">
-                  {i18n.language === 'en' ? 'Comprehensive AI Services' : '全方位AI服务'}
-                </h2>
-                <p className="text-lg md:text-xl text-semi-color-text-1 max-w-3xl mx-auto">
-                  {i18n.language === 'en' ?
-                    'From conversational AI to advanced analytics, we provide enterprise-ready solutions for every AI need.' :
-                    '从对话AI到高级分析，我们为每一个AI需求提供企业级解决方案。'
-                  }
-                </p>
+          {/* Stop managing complexity Section */}
+          <div className="w-full max-w-5xl mx-auto px-4 py-12">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-semi-color-text-0 mb-4">
+                {i18n.language === 'en' ? 'Stop managing complexity. Start shipping features.' : '停止管理复杂性。开始交付功能。'}
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {/* Managing 5+ provider relationships */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border transition-all duration-200">
+                <div className="space-y-3">
+                  <div className="flex items-start gap-2">
+                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-red-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
+                      </svg>
+                    </div>
+                    <p className="font-medium text-semi-color-text-1">
+                      {i18n.language === 'en' ? 'Managing 5+ provider relationships' : '管理5+供应商关系'}
+                    </p>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-green-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                      </svg>
+                    </div>
+                    <p className="font-medium text-semi-color-text-0">
+                      {i18n.language === 'en' ? 'Single API, single contract, unified billing' : '单一API，单一合同，统一计费'}
+                    </p>
+                  </div>
+                </div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-                {/* 智能对话 */}
-                <div className="bg-semi-color-bg-1 rounded-2xl p-6 md:p-8 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
-                  <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
-                    <span className="text-2xl">💬</span>
+              {/* Building custom retry logic */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border transition-all duration-200">
+                <div className="space-y-3">
+                  <div className="flex items-start gap-2">
+                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-red-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
+                      </svg>
+                    </div>
+                    <p className="font-medium text-semi-color-text-1">
+                      {i18n.language === 'en' ? 'Building custom retry logic' : '构建自定义重试逻辑'}
+                    </p>
                   </div>
-                  <h3 className="text-xl md:text-2xl font-semibold text-semi-color-text-0 mb-3">
-                    {i18n.language === 'en' ? 'Conversational AI' : '智能对话'}
-                  </h3>
-                  <p className="text-semi-color-text-1 leading-relaxed">
-                    {i18n.language === 'en' ?
-                      'Advanced chatbots and virtual assistants powered by GPT-4, Claude, and other leading models.' :
-                      '基于GPT-4、Claude等领先模型的高级聊天机器人和虚拟助手。'
-                    }
-                  </p>
+                  <div className="flex items-start gap-2">
+                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-green-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                      </svg>
+                    </div>
+                    <p className="font-medium text-semi-color-text-0">
+                      {i18n.language === 'en' ? 'Automatic failover between providers' : '供应商间自动故障转移'}
+                    </p>
+                  </div>
                 </div>
+              </div>
 
-                {/* 代码编辑 */}
-                <div className="bg-semi-color-bg-1 rounded-2xl p-6 md:p-8 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
-                  <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
-                    <span className="text-2xl">⚡</span>
+              {/* Capacity and rate limits */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border transition-all duration-200">
+                <div className="space-y-3">
+                  <div className="flex items-start gap-2">
+                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-red-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
+                      </svg>
+                    </div>
+                    <p className="font-medium text-semi-color-text-1">
+                      {i18n.language === 'en' ? 'Capacity and rate limits' : '容量和速率限制'}
+                    </p>
                   </div>
-                  <h3 className="text-xl md:text-2xl font-semibold text-semi-color-text-0 mb-3">
-                    {i18n.language === 'en' ? 'Code Generation' : '代码生成'}
-                  </h3>
-                  <p className="text-semi-color-text-1 leading-relaxed">
-                    {i18n.language === 'en' ?
-                      'AI-powered code completion, debugging, and optimization across multiple programming languages.' :
-                      'AI驱动的代码补全、调试和优化，支持多种编程语言。'
-                    }
-                  </p>
+                  <div className="flex items-start gap-2">
+                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-green-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                      </svg>
+                    </div>
+                    <p className="font-medium text-semi-color-text-0">
+                      {i18n.language === 'en' ? 'Fail over into our capacity when your limits are hit' : '当达到限制时故障转移到我们的容量'}
+                    </p>
+                  </div>
                 </div>
+              </div>
 
-                {/* 数据分析 */}
-                <div className="bg-semi-color-bg-1 rounded-2xl p-6 md:p-8 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
-                  <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
-                    <span className="text-2xl">📊</span>
+              {/* Maintaining separate code */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border transition-all duration-200 md:col-span-2 lg:col-span-1">
+                <div className="space-y-3">
+                  <div className="flex items-start gap-2">
+                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-red-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
+                      </svg>
+                    </div>
+                    <p className="font-medium text-semi-color-text-1">
+                      {i18n.language === 'en' ? 'Maintaining separate code for each new model' : '为每个新模型维护单独代码'}
+                    </p>
                   </div>
-                  <h3 className="text-xl md:text-2xl font-semibold text-semi-color-text-0 mb-3">
-                    {i18n.language === 'en' ? 'Data Analytics' : '数据分析'}
-                  </h3>
-                  <p className="text-semi-color-text-1 leading-relaxed">
-                    {i18n.language === 'en' ?
-                      'Intelligent data processing, pattern recognition, and predictive analytics for business insights.' :
-                      '智能数据处理、模式识别和预测分析，为业务提供深度洞察。'
-                    }
-                  </p>
-                </div>
-
-                {/* 内容创作 */}
-                <div className="bg-semi-color-bg-1 rounded-2xl p-6 md:p-8 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
-                  <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
-                    <span className="text-2xl">✍️</span>
+                  <div className="flex items-start gap-2">
+                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-green-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                      </svg>
+                    </div>
+                    <p className="font-medium text-semi-color-text-0">
+                      {i18n.language === 'en' ? 'Zero switching cost between models' : '模型间零切换成本'}
+                    </p>
                   </div>
-                  <h3 className="text-xl md:text-2xl font-semibold text-semi-color-text-0 mb-3">
-                    {i18n.language === 'en' ? 'Content Creation' : '内容创作'}
-                  </h3>
-                  <p className="text-semi-color-text-1 leading-relaxed">
-                    {i18n.language === 'en' ?
-                      'Automated content generation for marketing, documentation, and creative writing projects.' :
-                      '为营销、文档和创意写作项目提供自动化内容生成。'
-                    }
-                  </p>
-                </div>
-
-                {/* 图像处理 */}
-                <div className="bg-semi-color-bg-1 rounded-2xl p-6 md:p-8 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
-                  <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
-                    <span className="text-2xl">🎨</span>
-                  </div>
-                  <h3 className="text-xl md:text-2xl font-semibold text-semi-color-text-0 mb-3">
-                    {i18n.language === 'en' ? 'Image Generation' : '图像生成'}
-                  </h3>
-                  <p className="text-semi-color-text-1 leading-relaxed">
-                    {i18n.language === 'en' ?
-                      'AI-powered image creation, editing, and enhancement using DALL-E, Midjourney, and Stable Diffusion.' :
-                      '使用DALL-E、Midjourney和Stable Diffusion进行AI图像创建、编辑和增强。'
-                    }
-                  </p>
-                </div>
-
-                {/* 语音处理 */}
-                <div className="bg-semi-color-bg-1 rounded-2xl p-6 md:p-8 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
-                  <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
-                    <span className="text-2xl">🎵</span>
-                  </div>
-                  <h3 className="text-xl md:text-2xl font-semibold text-semi-color-text-0 mb-3">
-                    {i18n.language === 'en' ? 'Audio Processing' : '音频处理'}
-                  </h3>
-                  <p className="text-semi-color-text-1 leading-relaxed">
-                    {i18n.language === 'en' ?
-                      'Speech-to-text, text-to-speech, and audio generation capabilities for multimedia applications.' :
-                      '语音转文字、文字转语音和音频生成功能，适用于多媒体应用。'
-                    }
-                  </p>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* AI Models Section */}
-          <div className="w-full py-16 md:py-20 lg:py-24 px-4 bg-semi-color-bg-1">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-12 md:mb-16">
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-semi-color-text-0 mb-4">
-                  {i18n.language === 'en' ? 'Leading AI Models' : '领先AI模型'}
-                </h2>
-                <p className="text-lg md:text-xl text-semi-color-text-1 max-w-3xl mx-auto">
+          {/* From Proof-of-Concept to Production */}
+          <div className="w-full max-w-7xl space-y-12 mx-auto px-4 py-16">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-semi-color-text-0 mb-4">
+                {i18n.language === 'en' ? 'From Proof-of-Concept to Production' : '从概念验证到生产环境'}
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {/* Enterprise-Grade Performance */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
+                  <span className="text-2xl">⚡</span>
+                </div>
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Enterprise-Grade Performance' : '企业级性能'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 leading-relaxed">
                   {i18n.language === 'en' ?
-                    'Access to the most advanced AI models from top providers worldwide.' :
-                    '接入全球顶级供应商的最先进AI模型。'
+                    'Edge deployed, with automatic failover for best-in-class uptime.' :
+                    '边缘部署，自动故障转移，确保一流的正常运行时间。'
                   }
                 </p>
               </div>
 
-              <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 md:gap-8 lg:gap-10 max-w-5xl mx-auto">
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <Moonshot size={isMobile ? 48 : 64} />
+              {/* High Rate Limits */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
+                  <span className="text-2xl">📊</span>
                 </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <OpenAI size={isMobile ? 48 : 64} />
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'High Rate Limits' : '高速率限制'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 leading-relaxed mb-2">
+                  {i18n.language === 'en' ?
+                    'Billions of requests and trillions of tokens, every week.' :
+                    '每周数十亿请求和数万亿token。'
+                  }
+                </p>
+                <Link to="/pricing" className="text-xs text-semi-color-primary hover:underline">
+                  {i18n.language === 'en' ? 'View stats →' : '查看统计 →'}
+                </Link>
+              </div>
+
+              {/* Automatic Failover */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
+                  <span className="text-2xl">🔄</span>
                 </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <XAI size={isMobile ? 48 : 64} />
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Automatic Failover' : '自动故障转移'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 leading-relaxed mb-2">
+                  {i18n.language === 'en' ?
+                    'With 50+ cloud providers at your back.' :
+                    '50+云供应商为您提供支持。'
+                  }
+                </p>
+                <a href="#" className="text-xs text-semi-color-primary hover:underline">
+                  {i18n.language === 'en' ? 'Learn More →' : '了解更多 →'}
+                </a>
+              </div>
+
+              {/* Enterprise Performance */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
+                  <span className="text-2xl">🌍</span>
                 </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <Zhipu.Color size={isMobile ? 48 : 64} />
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Enterprise Performance' : '企业级性能'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 leading-relaxed">
+                  {i18n.language === 'en' ?
+                    'Deployed globally at the edge, with minimal latency.' :
+                    '全球边缘部署，最小延迟。'
+                  }
+                </p>
+              </div>
+
+              {/* Unified Billing */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
+                  <span className="text-2xl">💳</span>
                 </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <Claude.Color size={isMobile ? 48 : 64} />
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Unified Billing' : '统一计费'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 leading-relaxed">
+                  {i18n.language === 'en' ?
+                    'Deposit credits on our platform and use them anywhere.' :
+                    '在我们平台存入积分，随处使用。'
+                  }
+                </p>
+              </div>
+
+              {/* Compliance & Privacy */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
+                  <span className="text-2xl">🔒</span>
                 </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <Gemini.Color size={isMobile ? 48 : 64} />
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Compliance & Privacy' : '合规与隐私'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 leading-relaxed">
+                  {i18n.language === 'en' ?
+                    'GDPR compliance. ZDR support.' :
+                    'GDPR合规。ZDR支持。'
+                  }
+                </p>
+              </div>
+
+              {/* Zero-Logging Default */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
+                  <span className="text-2xl">🛡️</span>
                 </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <DeepSeek.Color size={isMobile ? 48 : 64} />
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Zero-Logging Default' : '默认零日志'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 leading-relaxed">
+                  {i18n.language === 'en' ?
+                    'Route to providers that protect your data.' :
+                    '路由到保护您数据的供应商。'
+                  }
+                </p>
+              </div>
+
+              {/* Unified Reporting */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mb-4">
+                  <span className="text-2xl">📈</span>
                 </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <Qwen.Color size={isMobile ? 48 : 64} />
-                </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <Midjourney size={isMobile ? 48 : 64} />
-                </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <Suno size={isMobile ? 48 : 64} />
-                </div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center">
-                  <Typography.Text className="!text-2xl sm:!text-3xl md:!text-4xl font-bold text-semi-color-primary">30+</Typography.Text>
-                </div>
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Unified Reporting' : '统一报告'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 leading-relaxed">
+                  {i18n.language === 'en' ?
+                    'View and export all API requests across all users.' :
+                    '查看和导出所有用户的所有API请求。'
+                  }
+                </p>
               </div>
             </div>
           </div>
 
-          {/* Features Section */}
-          <div className="w-full py-16 md:py-20 lg:py-24 px-4">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-12 md:mb-16">
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-semi-color-text-0 mb-4">
-                  {i18n.language === 'en' ? 'Enterprise Features' : '企业级特性'}
-                </h2>
-                <p className="text-lg md:text-xl text-semi-color-text-1 max-w-3xl mx-auto">
+          {/* Ready to transform how you build with AI? */}
+          <div className="w-full max-w-7xl space-y-12 mx-auto px-4 py-16">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-semi-color-text-0 mb-4">
+                {i18n.language === 'en' ? 'Ready to transform how you build with AI?' : '准备好改变您构建AI的方式了吗？'}
+              </h2>
+              <p className="text-lg md:text-xl text-semi-color-text-1 max-w-3xl mx-auto">
+                {i18n.language === 'en' ?
+                  'Join thousands of companies already building with our platform.' :
+                  '加入已经在使用我们平台构建的数千家公司。'
+                }
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {/* Get Started */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300 text-center">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mx-auto mb-4">
+                  <span className="text-2xl">⚡</span>
+                </div>
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Get Started' : '开始使用'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 mb-4">
                   {i18n.language === 'en' ?
-                    'Built for enterprise scale with advanced security, monitoring, and management capabilities.' :
-                    '为企业规模构建，具备高级安全性、监控和管理功能。'
+                    'Start with just a credit card. Upgrade when ready.' :
+                    '只需信用卡即可开始。准备好时升级。'
                   }
                 </p>
+                <Link to="/console">
+                  <Button
+                    theme="outline"
+                    size="small"
+                    className="w-full"
+                  >
+                    {i18n.language === 'en' ? 'Create an API Key' : '创建API密钥'}
+                  </Button>
+                </Link>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-semi-color-primary-light-default rounded-2xl flex items-center justify-center mx-auto mb-4">
-                    <span className="text-3xl">🔒</span>
-                  </div>
-                  <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
-                    {i18n.language === 'en' ? 'Enterprise Security' : '企业级安全'}
-                  </h3>
-                  <p className="text-semi-color-text-1 text-sm">
-                    {i18n.language === 'en' ? 'Advanced encryption and access control' : '高级加密和访问控制'}
-                  </p>
+              {/* Contact Sales */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300 text-center">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mx-auto mb-4">
+                  <span className="text-2xl">💬</span>
                 </div>
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Contact Sales' : '联系销售'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 mb-4">
+                  {i18n.language === 'en' ?
+                    'Speak with our enterprise team' :
+                    '与我们的企业团队交谈'
+                  }
+                </p>
+                <Button
+                  theme="solid"
+                  type="primary"
+                  size="small"
+                  className="w-full"
+                  onClick={() => window.open('mailto:sales@example.com', '_blank')}
+                >
+                  {i18n.language === 'en' ? 'Get in touch' : '联系我们'}
+                </Button>
+              </div>
 
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-semi-color-primary-light-default rounded-2xl flex items-center justify-center mx-auto mb-4">
-                    <span className="text-3xl">📈</span>
-                  </div>
-                  <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
-                    {i18n.language === 'en' ? 'Real-time Analytics' : '实时分析'}
-                  </h3>
-                  <p className="text-semi-color-text-1 text-sm">
-                    {i18n.language === 'en' ? 'Comprehensive usage monitoring' : '全面的使用监控'}
-                  </p>
+              {/* Read the Docs */}
+              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border hover:border-semi-color-primary transition-all duration-300 text-center">
+                <div className="w-12 h-12 bg-semi-color-primary-light-default rounded-xl flex items-center justify-center mx-auto mb-4">
+                  <span className="text-2xl">📚</span>
                 </div>
-
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-semi-color-primary-light-default rounded-2xl flex items-center justify-center mx-auto mb-4">
-                    <span className="text-3xl">⚡</span>
-                  </div>
-                  <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
-                    {i18n.language === 'en' ? 'High Performance' : '高性能'}
-                  </h3>
-                  <p className="text-semi-color-text-1 text-sm">
-                    {i18n.language === 'en' ? 'Load balancing and caching' : '负载均衡和缓存'}
-                  </p>
-                </div>
-
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-semi-color-primary-light-default rounded-2xl flex items-center justify-center mx-auto mb-4">
-                    <span className="text-3xl">🌍</span>
-                  </div>
-                  <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
-                    {i18n.language === 'en' ? 'Global Scale' : '全球规模'}
-                  </h3>
-                  <p className="text-semi-color-text-1 text-sm">
-                    {i18n.language === 'en' ? 'Multi-region deployment' : '多区域部署'}
-                  </p>
-                </div>
+                <h3 className="text-lg font-semibold text-semi-color-text-0 mb-2">
+                  {i18n.language === 'en' ? 'Read the Docs' : '阅读文档'}
+                </h3>
+                <p className="text-sm text-semi-color-text-1 mb-4">
+                  {i18n.language === 'en' ?
+                    'How we help uptime & protect data' :
+                    '我们如何帮助正常运行时间和保护数据'
+                  }
+                </p>
+                {docsLink && (
+                  <Button
+                    theme="outline"
+                    size="small"
+                    className="w-full"
+                    onClick={() => window.open(docsLink, '_blank')}
+                  >
+                    {i18n.language === 'en' ? 'Documentation' : '文档'}
+                  </Button>
+                )}
               </div>
             </div>
           </div>
