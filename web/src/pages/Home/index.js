@@ -191,6 +191,52 @@ const Home = () => {
                     )
                   )}
                 </div>
+
+                {/* 兼容软件应用列表 */}
+                <div className="mt-16 md:mt-20 lg:mt-24 w-full">
+                  <div className="flex items-center mb-8 md:mb-10 justify-center">
+                    <Text type="tertiary" className="text-lg md:text-xl lg:text-2xl font-light">
+                      {i18n.language === 'en' ? 'Compatible Applications' : '兼容应用生态'}
+                    </Text>
+                  </div>
+                  <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 md:gap-6 max-w-5xl mx-auto px-4">
+                    {[
+                      { name: 'Kilo Code', icon: '⚡', desc: i18n.language === 'en' ? 'Code Editor' : '代码编辑器' },
+                      { name: 'Roo Code', icon: '🦘', desc: i18n.language === 'en' ? 'AI Coding' : 'AI编程' },
+                      { name: 'SillyTavern', icon: '🎭', desc: i18n.language === 'en' ? 'Character Chat' : '角色聊天' },
+                      { name: 'OpenCode', icon: '📝', desc: i18n.language === 'en' ? 'Open Source' : '开源编程' },
+                      { name: 'Claude Code', icon: '🤖', desc: i18n.language === 'en' ? 'AI Assistant' : 'AI助手' },
+                      { name: 'Gemini CLI', icon: '💎', desc: i18n.language === 'en' ? 'Command Line' : '命令行工具' },
+                      { name: 'Cherry Studio', icon: '🍒', desc: i18n.language === 'en' ? 'Creative Suite' : '创意套件' },
+                      { name: 'ChatBox', icon: '💬', desc: i18n.language === 'en' ? 'Chat Client' : '聊天客户端' },
+                      { name: 'Cline', icon: '🔧', desc: i18n.language === 'en' ? 'Dev Tools' : '开发工具' },
+                      { name: 'Omate', icon: '🎯', desc: i18n.language === 'en' ? 'Automation' : '自动化工具' }
+                    ].map((app, index) => (
+                      <div
+                        key={index}
+                        className="bg-semi-color-bg-1 bg-opacity-60 backdrop-blur-sm rounded-xl p-4 border border-semi-color-border border-opacity-30 hover:border-semi-color-primary hover:border-opacity-50 transition-all duration-300 hover:transform hover:scale-105"
+                      >
+                        <div className="text-center">
+                          <div className="text-2xl md:text-3xl mb-2">{app.icon}</div>
+                          <h4 className="text-sm md:text-base font-semibold text-semi-color-text-0 mb-1 leading-tight">
+                            {app.name}
+                          </h4>
+                          <p className="text-xs text-semi-color-text-2 leading-tight">
+                            {app.desc}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="text-center mt-6 md:mt-8">
+                    <Text type="tertiary" className="text-sm md:text-base">
+                      {i18n.language === 'en' ?
+                        'And many more applications supporting OpenAI-compatible APIs' :
+                        '以及更多支持OpenAI兼容API的应用程序'
+                      }
+                    </Text>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

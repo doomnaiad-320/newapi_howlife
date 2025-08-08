@@ -26,6 +26,7 @@ import OAuth2Callback from './components/auth/OAuth2Callback.js';
 import PersonalSetting from './components/settings/PersonalSetting.js';
 import Setup from './pages/Setup/index.js';
 import SetupCheck from './components/layout/SetupCheck.js';
+import SEOHead from './components/seo/SEOHead.js';
 
 const Home = lazy(() => import('./pages/Home'));
 const Detail = lazy(() => import('./pages/Detail'));
@@ -36,6 +37,7 @@ function App() {
 
   return (
     <SetupCheck>
+      <SEOHead />
       <Routes>
         <Route
           path='/'

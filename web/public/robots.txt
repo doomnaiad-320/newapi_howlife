@@ -1,3 +1,38 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Allow: /
+Allow: /pricing
+Allow: /playground
+
+# 禁止爬取敏感页面
+Disallow: /admin
+Disallow: /api/
+Disallow: /console/
+Disallow: /user/
+Disallow: /channel/
+Disallow: /token/
+Disallow: /log/
+Disallow: /setting/
+Disallow: /redemption/
+Disallow: /topup/
+Disallow: /task/
+Disallow: /midjourney/
+Disallow: /chat/
+
+# 允许爬取静态资源
+Allow: /static/
+Allow: /assets/
+Allow: /*.css
+Allow: /*.js
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.svg
+Allow: /*.ico
+
+# 爬取频率限制
+Crawl-delay: 1
+
+# Sitemap位置
+Sitemap: /sitemap.xml
