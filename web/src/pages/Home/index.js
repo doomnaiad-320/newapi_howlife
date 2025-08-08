@@ -243,113 +243,137 @@ const Home = () => {
 
           {/* Stop managing complexity Section */}
           <div className="w-full max-w-5xl mx-auto px-4 py-12">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-semi-color-text-0 mb-4">
+            <div className="text-center mb-16">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-semi-color-text-0 mb-6">
                 {i18n.language === 'en' ? 'Stop managing complexity. Start shipping features.' : '停止管理复杂性。开始交付功能。'}
               </h2>
+              <p className="text-lg md:text-xl text-semi-color-text-1 max-w-3xl mx-auto">
+                {i18n.language === 'en' ?
+                  'Focus on your customers, not your infrastructure. Unified access to 30+ AI models with zero operational overhead.' :
+                  '专注于您的客户，而不是基础设施。统一访问30+AI模型，零运营开销。'
+                }
+              </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {/* Managing 5+ provider relationships */}
-              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border transition-all duration-200">
-                <div className="space-y-3">
-                  <div className="flex items-start gap-2">
-                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-red-500">
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+              {/* Left Column - Problems */}
+              <div className="space-y-6">
+                <h3 className="text-xl font-semibold text-semi-color-text-0 mb-6 text-center md:text-left">
+                  {i18n.language === 'en' ? 'Traditional Challenges' : '传统挑战'}
+                </h3>
+
+                <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 w-6 h-6 flex-shrink-0 text-red-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
                       </svg>
                     </div>
-                    <p className="font-medium text-semi-color-text-1">
-                      {i18n.language === 'en' ? 'Managing 5+ provider relationships' : '管理5+供应商关系'}
-                    </p>
+                    <div>
+                      <h4 className="font-semibold text-semi-color-text-0 mb-1">
+                        {i18n.language === 'en' ? 'Managing 5+ provider relationships' : '管理5+供应商关系'}
+                      </h4>
+                      <p className="text-sm text-semi-color-text-1">
+                        {i18n.language === 'en' ? 'Multiple contracts, billing systems, and support channels' : '多个合同、计费系统和支持渠道'}
+                      </p>
+                    </div>
                   </div>
-                  <div className="flex items-start gap-2">
-                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-green-500">
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                </div>
+
+                <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 w-6 h-6 flex-shrink-0 text-red-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
                       </svg>
                     </div>
-                    <p className="font-medium text-semi-color-text-0">
-                      {i18n.language === 'en' ? 'Single API, single contract, unified billing' : '单一API，单一合同，统一计费'}
-                    </p>
+                    <div>
+                      <h4 className="font-semibold text-semi-color-text-0 mb-1">
+                        {i18n.language === 'en' ? 'Building custom retry logic' : '构建自定义重试逻辑'}
+                      </h4>
+                      <p className="text-sm text-semi-color-text-1">
+                        {i18n.language === 'en' ? 'Complex error handling and failover mechanisms' : '复杂的错误处理和故障转移机制'}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 w-6 h-6 flex-shrink-0 text-red-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-semi-color-text-0 mb-1">
+                        {i18n.language === 'en' ? 'Capacity and rate limits' : '容量和速率限制'}
+                      </h4>
+                      <p className="text-sm text-semi-color-text-1">
+                        {i18n.language === 'en' ? 'Unpredictable service availability and throttling' : '不可预测的服务可用性和限流'}
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
 
-              {/* Building custom retry logic */}
-              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border transition-all duration-200">
-                <div className="space-y-3">
-                  <div className="flex items-start gap-2">
-                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-red-500">
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
-                      </svg>
-                    </div>
-                    <p className="font-medium text-semi-color-text-1">
-                      {i18n.language === 'en' ? 'Building custom retry logic' : '构建自定义重试逻辑'}
-                    </p>
-                  </div>
-                  <div className="flex items-start gap-2">
-                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-green-500">
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+              {/* Right Column - Solutions */}
+              <div className="space-y-6">
+                <h3 className="text-xl font-semibold text-semi-color-text-0 mb-6 text-center md:text-left">
+                  {i18n.language === 'en' ? 'Our Solution' : '我们的解决方案'}
+                </h3>
+
+                <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-primary border-opacity-30 bg-gradient-to-br from-semi-color-primary/5 to-transparent">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 w-6 h-6 flex-shrink-0 text-green-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
                       </svg>
                     </div>
-                    <p className="font-medium text-semi-color-text-0">
-                      {i18n.language === 'en' ? 'Automatic failover between providers' : '供应商间自动故障转移'}
-                    </p>
+                    <div>
+                      <h4 className="font-semibold text-semi-color-text-0 mb-1">
+                        {i18n.language === 'en' ? 'Single API, single contract, unified billing' : '单一API，单一合同，统一计费'}
+                      </h4>
+                      <p className="text-sm text-semi-color-text-1">
+                        {i18n.language === 'en' ? 'One integration point for all your AI needs' : '满足所有AI需求的单一集成点'}
+                      </p>
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              {/* Capacity and rate limits */}
-              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border transition-all duration-200">
-                <div className="space-y-3">
-                  <div className="flex items-start gap-2">
-                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-red-500">
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
-                      </svg>
-                    </div>
-                    <p className="font-medium text-semi-color-text-1">
-                      {i18n.language === 'en' ? 'Capacity and rate limits' : '容量和速率限制'}
-                    </p>
-                  </div>
-                  <div className="flex items-start gap-2">
-                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-green-500">
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-primary border-opacity-30 bg-gradient-to-br from-semi-color-primary/5 to-transparent">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 w-6 h-6 flex-shrink-0 text-green-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
                       </svg>
                     </div>
-                    <p className="font-medium text-semi-color-text-0">
-                      {i18n.language === 'en' ? 'Fail over into our capacity when your limits are hit' : '当达到限制时故障转移到我们的容量'}
-                    </p>
+                    <div>
+                      <h4 className="font-semibold text-semi-color-text-0 mb-1">
+                        {i18n.language === 'en' ? 'Automatic failover between providers' : '供应商间自动故障转移'}
+                      </h4>
+                      <p className="text-sm text-semi-color-text-1">
+                        {i18n.language === 'en' ? 'Built-in redundancy and intelligent routing' : '内置冗余和智能路由'}
+                      </p>
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              {/* Maintaining separate code */}
-              <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-border transition-all duration-200 md:col-span-2 lg:col-span-1">
-                <div className="space-y-3">
-                  <div className="flex items-start gap-2">
-                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-red-500">
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
-                      </svg>
-                    </div>
-                    <p className="font-medium text-semi-color-text-1">
-                      {i18n.language === 'en' ? 'Maintaining separate code for each new model' : '为每个新模型维护单独代码'}
-                    </p>
-                  </div>
-                  <div className="flex items-start gap-2">
-                    <div className="mt-1 w-5 h-5 flex-shrink-0 text-green-500">
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
+                <div className="bg-semi-color-bg-1 rounded-xl p-6 border border-semi-color-primary border-opacity-30 bg-gradient-to-br from-semi-color-primary/5 to-transparent">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 w-6 h-6 flex-shrink-0 text-green-500">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
                       </svg>
                     </div>
-                    <p className="font-medium text-semi-color-text-0">
-                      {i18n.language === 'en' ? 'Zero switching cost between models' : '模型间零切换成本'}
-                    </p>
+                    <div>
+                      <h4 className="font-semibold text-semi-color-text-0 mb-1">
+                        {i18n.language === 'en' ? 'Unlimited capacity with smart routing' : '智能路由的无限容量'}
+                      </h4>
+                      <p className="text-sm text-semi-color-text-1">
+                        {i18n.language === 'en' ? 'Scale without worrying about individual provider limits' : '扩展而无需担心单个供应商限制'}
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -555,15 +579,11 @@ const Home = () => {
                     '与我们的企业团队交谈'
                   }
                 </p>
-                <Button
-                  theme="solid"
-                  type="primary"
-                  size="small"
-                  className="w-full"
-                  onClick={() => window.open('mailto:sales@example.com', '_blank')}
-                >
-                  {i18n.language === 'en' ? 'Get in touch' : '联系我们'}
-                </Button>
+                <div className="bg-semi-color-bg-2 rounded-lg p-3 border border-semi-color-border">
+                  <p className="text-sm font-mono text-semi-color-text-0">
+                    QQ: 248243242
+                  </p>
+                </div>
               </div>
 
               {/* Read the Docs */}
