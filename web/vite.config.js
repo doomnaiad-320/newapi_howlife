@@ -63,24 +63,15 @@ export default defineConfig({
     host: '0.0.0.0',
     proxy: {
       '/api': {
-        // 本地开发后端地址（注释掉，最终提交时恢复）
-        // target: 'http://localhost:3000',
-        // 临时使用线上服务器进行开发
-        target: 'http://110.42.60.136:3000',
+        target: 'http://localhost:3000',
         changeOrigin: true,
       },
       '/mj': {
-        // 本地开发后端地址（注释掉，最终提交时恢复）
-        // target: 'http://localhost:3000',
-        // 临时使用线上服务器进行开发
-        target: 'http://110.42.60.136:3000',
+        target: 'http://localhost:3000',
         changeOrigin: true,
       },
       '/pg': {
-        // 本地开发后端地址（注释掉，最终提交时恢复）
-        // target: 'http://localhost:3000',
-        // 临时使用线上服务器进行开发
-        target: 'http://110.42.60.136:3000',
+        target: 'http://localhost:3000',
         changeOrigin: true,
       },
     },

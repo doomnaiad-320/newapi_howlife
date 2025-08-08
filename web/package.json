@@ -82,7 +82,5 @@
     "singleQuote": true,
     "jsxSingleQuote": true
   },
-  "_proxy_comment": "本地开发后端地址（注释掉，最终提交时恢复）",
-  "_proxy_local": "http://localhost:3000",
-  "proxy": "http://110.42.60.136:3000"
+  "proxy": "http://localhost:3000"
 }
